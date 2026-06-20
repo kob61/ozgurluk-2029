@@ -1,0 +1,7 @@
+# broker ekstreleri / hassas ham dosyalar (repoya girmesin)
+*.pdf
+*.xls
+*.xlsx
+ham-ekstreler/
+.DS_Store
+__pycache__/
