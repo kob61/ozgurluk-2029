@@ -1,8 +1,8 @@
 {
-  "para_birimi": "EUR",
-  "hedef_2029_likit": 150000,
-  "hedef_yillik_gelir": 12500,
+  "para_birimi": "USD",
+  "hedef_2029_likit": 159600,
+  "hedef_yillik_gelir": 13700,
   "aylik_katki": 1875,
   "hedef_tarih": "2029-12",
-  "_not": "Bu sayilar taslaktir. hedef-2029.md'deki degerleri dogrulayip burayi guncelle. Scriptler buradan okur."
+  "_not": "Calisma para birimi USD. Tum degerler USD girilir."
 }
